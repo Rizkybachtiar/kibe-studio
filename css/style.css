@@ -547,3 +547,32 @@ h2 {
   opacity: 1;
   transform: translateY(0);
 }
+
+/* TOMBOL UNDUH CV */
+.cv-row {
+  margin-top: 24px;
+}
+
+/* STATUS KETERSEDIAAN DI KONTAK */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+/* PRATINJAU GAMBAR DI DALAM MODAL */
+.modal-img {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  margin: 16px 0 4px;
+  display: block;
+}
+
+.modal-img.hidden {
+  display: none;
+}

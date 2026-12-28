@@ -165,3 +165,22 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 
 revealTargets.forEach((el) => observer.observe(el));
+
+// 8. Pratinjau Gambar Otomatis di Pop-up Modal (opsional)
+const modalImgEl = document.getElementById('modalImage');
+document.querySelectorAll('.open-modal-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const key = btn.dataset.project;
+    const data = (typeof projectData !== 'undefined') ? projectData[key] : null;
+    if (modalImgEl) {
+      if (data && data.image) {
+        modalImgEl.src = data.image;
+        modalImgEl.alt = data.title || 'Pratinjau karya';
+        modalImgEl.classList.remove('hidden');
+      } else {
+        modalImgEl.classList.add('hidden');
+        modalImgEl.src = '';
+      }
+    }
+  });
+});
