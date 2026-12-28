@@ -120,3 +120,17 @@ if (themeToggle) {
     }
   });
 }
+
+// 5. Tombol Salin Email (Copy to Clipboard)
+const copyEmailBtn = document.getElementById('copyEmailBtn');
+if (copyEmailBtn) {
+  copyEmailBtn.addEventListener('click', () => {
+    const email = copyEmailBtn.dataset.email;
+    navigator.clipboard.writeText(email).then(() => {
+      copyEmailBtn.textContent = 'Tersalin!';
+      setTimeout(() => {
+        copyEmailBtn.textContent = 'Salin';
+      }, 1800);
+    });
+  });
+}

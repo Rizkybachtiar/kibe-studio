@@ -473,3 +473,46 @@ h2 {
   border-color: var(--accent);
   color: var(--accent);
 }
+
+/* BARIS "SEKARANG / NOW" */
+.now-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 32px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.now-bar strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.now-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+/* TOMBOL SALIN EMAIL */
+.copy-email-btn {
+  background: none;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  padding: 4px 10px;
+  cursor: pointer;
+  margin-left: -16px;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.copy-email-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
