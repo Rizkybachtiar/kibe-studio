@@ -446,3 +446,30 @@ h2 {
   flex-shrink: 0;
   opacity: 0.85;
 }
+
+/* MODE TERANG (EDITORIAL OFF-WHITE) */
+:root[data-theme="light"] {
+  --bg: #f5f3ee;
+  --surface: #eae6dc;
+  --line: rgba(17, 17, 16, 0.14);
+  --text: #111110;
+  --muted: #5c5a54;
+  --accent: #e04314;
+}
+
+.theme-toggle {
+  background: none;
+  border: 1px solid var(--line);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}

@@ -96,3 +96,27 @@ document.addEventListener('keydown', (e) => {
     closeModal();
   }
 });
+
+// 4. Toggle Mode Gelap & Terang (tersimpan otomatis di browser)
+const themeToggle = document.getElementById('themeToggle');
+const savedTheme = localStorage.getItem('kibe-theme');
+
+if (savedTheme === 'light') {
+  document.documentElement.setAttribute('data-theme', 'light');
+  if (themeToggle) themeToggle.textContent = 'Gelap';
+}
+
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+    if (isLight) {
+      document.documentElement.removeAttribute('data-theme');
+      localStorage.setItem('kibe-theme', 'dark');
+      themeToggle.textContent = 'Terang';
+    } else {
+      document.documentElement.setAttribute('data-theme', 'light');
+      localStorage.setItem('kibe-theme', 'light');
+      themeToggle.textContent = 'Gelap';
+    }
+  });
+}
