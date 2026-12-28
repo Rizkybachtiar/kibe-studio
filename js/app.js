@@ -23,7 +23,7 @@ const projectData = {
     title: 'KibeLink & Vault',
     desc: 'Web hub pribadi super ringan untuk mengumpulkan tautan sosial media, referensi coding, dan catatan cepat dalam satu tampilan gelap yang rapi dan responsif.',
     tags: ['HTML5', 'CSS3', 'JavaScript Native', 'VS Code'],
-    link: '#'
+    link: 'https://rizkybachtiar.github.io/kibelink-vault/'
   },
   graffiti: {
     category: 'Graffiti',
@@ -184,3 +184,4 @@ document.querySelectorAll('.open-modal-btn').forEach((btn) => {
     }
   });
 });
+
