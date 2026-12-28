@@ -1,0 +1,98 @@
+﻿// 1. Filter Kategori Proyek
+const filterButtons = document.querySelectorAll('.filter-btn');
+const workCards = document.querySelectorAll('.work-card');
+
+filterButtons.forEach((button) => {
+  button.addEventListener('click', () => {
+    filterButtons.forEach((btn) => btn.classList.remove('active'));
+    button.classList.add('active');
+
+    const filter = button.dataset.filter;
+
+    workCards.forEach((card) => {
+      const match = filter === 'all' || card.dataset.category === filter;
+      card.classList.toggle('hidden', !match);
+    });
+  });
+});
+
+// 2. Data Detail Proyek untuk Pop-up Modal
+const projectData = {
+  kibelink: {
+    category: 'Coding',
+    title: 'KibeLink & Vault',
+    desc: 'Web hub pribadi super ringan untuk mengumpulkan tautan sosial media, referensi coding, dan catatan cepat dalam satu tampilan gelap yang rapi dan responsif.',
+    tags: ['HTML5', 'CSS3', 'JavaScript Native', 'VS Code'],
+    link: '#'
+  },
+  graffiti: {
+    category: 'Graffiti',
+    title: 'Street Lettering Series',
+    desc: 'Eksplorasi gaya tipografi jalanan, bentuk huruf tajam, dan kombinasi warna neon kontras tinggi untuk sketsa manual maupun aset digital.',
+    tags: ['Street Art', 'Lettering', 'Canva', 'Color Palette'],
+    link: '#'
+  },
+  kibegeming: {
+    category: 'Content',
+    title: 'Kibe Geming Highlights',
+    desc: 'Produksi video pendek format vertikal 9:16 berisi momen terbaik gaming untuk YouTube Shorts, TikTok, dan Instagram Reels dengan potongan cepat.',
+    tags: ['CapCut', '9:16 Vertical', 'YouTube Shorts', 'TikTok'],
+    link: '#'
+  },
+  practice: {
+    category: 'Coding',
+    title: 'Mobile & Web Practice',
+    desc: 'Kumpulan eksperimen dan latihan pemrograman lintas platform mulai dari tampilan aplikasi mobile Flutter, logika dasar Python, hingga web statis.',
+    tags: ['Flutter / Dart', 'Python', 'HTML/CSS', 'UI Practice'],
+    link: '#'
+  }
+};
+
+// 3. Logika Buka & Tutup Modal
+const modal = document.getElementById('projectModal');
+const modalBackdrop = document.getElementById('modalBackdrop');
+const modalClose = document.getElementById('modalClose');
+const modalDismiss = document.getElementById('modalDismiss');
+const modalCategory = document.getElementById('modalCategory');
+const modalTitle = document.getElementById('modalTitle');
+const modalDesc = document.getElementById('modalDesc');
+const modalTags = document.getElementById('modalTags');
+const modalLink = document.getElementById('modalLink');
+
+function openModal(key) {
+  const data = projectData[key];
+  if (!data) return;
+
+  modalCategory.textContent = data.category;
+  modalTitle.textContent = data.title;
+  modalDesc.textContent = data.desc;
+  modalLink.href = data.link;
+
+  modalTags.innerHTML = data.tags
+    .map((tag) => `<span class="modal-tag">${tag}</span>`)
+    .join('');
+
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+
+document.querySelectorAll('.open-modal-btn').forEach((btn) => {
+  btn.addEventListener('click', () => openModal(btn.dataset.project));
+});
+
+[modalBackdrop, modalClose, modalDismiss].forEach((el) => {
+  el.addEventListener('click', closeModal);
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && modal.classList.contains('open')) {
+    closeModal();
+  }
+});

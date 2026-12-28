@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kibe — Rizky Bachtiar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header class="site-header">
+      <a href="#" class="logo">KIBE.</a>
+      <nav class="site-nav">
+        <a href="#work">Karya</a>
+        <a href="#about">Profil</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro">
+        <p class="eyebrow">Tangerang Selatan — Mahasiswa Sistem Informasi</p>
+        <h1>
+          Rizky Bachtiar.<br>
+          Ngoding web ringan,<br>
+          bikin <span class="accent">graffiti</span> & eksplorasi kreatif.
+        </h1>
+        <div class="intro-bottom">
+          <p class="intro-note">
+            Sering dipanggil <strong>Kibe</strong>. Membangun proyek kecil yang fungsional,
+            menjaga ritme antara kuliah, kerja, olahraga, dan eksplorasi kreatif.
+          </p>
+          <a href="#work" class="text-link">Lihat daftar karya ↓</a>
+        </div>
+      </section>
+
+      <section id="work" class="work-section">
+        <div class="section-top">
+          <h2>Arsip Karya</h2>
+          <div class="filters">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="coding">Coding</button>
+            <button class="filter-btn" data-filter="graffiti">Graffiti</button>
+          </div>
+        </div>
+
+        <div class="project-list" id="workGrid">
+          <article class="project-row work-card" data-category="coding">
+            <span class="p-num">01</span>
+            <div class="p-main">
+              <h3>KibeLink & Vault</h3>
+              <p>Web hub pribadi untuk menyimpan tautan penting dan catatan cepat.</p>
+            </div>
+            <span class="p-cat">Coding</span>
+            <button type="button" class="p-action open-modal-btn" data-project="kibelink">Buka ↗</button>
+          </article>
+
+          <article class="project-row work-card" data-category="graffiti">
+            <span class="p-num">02</span>
+            <div class="p-main">
+              <h3>Street Lettering Series</h3>
+              <p>Eksplorasi tipografi liar, sketsa huruf, dan kombinasi warna kontras.</p>
+            </div>
+            <span class="p-cat">Graffiti</span>
+            <button type="button" class="p-action open-modal-btn" data-project="graffiti">Buka ↗</button>
+          </article>
+
+          <article class="project-row work-card" data-category="coding">
+            <span class="p-num">03</span>
+            <div class="p-main">
+              <h3>Mobile & Web Practice</h3>
+              <p>Latihan antarmuka Flutter, Python, dan web native dari bangku kuliah.</p>
+            </div>
+            <span class="p-cat">Coding</span>
+            <button type="button" class="p-action open-modal-btn" data-project="practice">Buka ↗</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about-section">
+        <div class="about-col">
+          <h2>Profil Singkat</h2>
+        </div>
+        <div class="about-col about-content">
+          <p>
+            Saat ini sedang menempuh semester 6 Sistem Informasi di Tangerang Selatan.
+            Di waktu luang setelah aktivitas kerja, saya belajar membangun antarmuka web
+            yang bersih tanpa framework berat, menggambar lettering graffiti, jogging,
+            dan main bola/futsal.
+          </p>
+          <div class="meta-row">
+            <div>
+              <span class="meta-k">Tools</span>
+              <span class="meta-v">VS Code, Draw.io, CapCut, Canva</span>
+            </div>
+            <div>
+              <span class="meta-k">Stack</span>
+              <span class="meta-v">HTML, CSS, JavaScript, Flutter, Python</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <p class="eyebrow">Kontak & Kanal</p>
+        <h2>Mau ngobrol soal proyek atau kolaborasi?</h2>
+        <div class="contact-links">
+          <a href="https://www.threads.com/@rizkybachtiar02" target="_blank" class="social-item">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 12c0-4.4-3.1-8-7-8s-7 3.6-7 8 3.1 8 7 8c2.2 0 4.2-.9 5.5-2.3"/>
+              <path d="M15.2 12.2c0 2.1-1.3 3.3-3.1 3.3-1.5 0-2.6-.9-2.6-2.1 0-1.3 1.1-2.1 2.7-2.1 1.1 0 2.2.3 3 .9"/>
+              <path d="M15.2 12.2V9.8c0-1.6-1.1-2.8-2.9-2.8-1.3 0-2.4.6-3 1.6"/>
+              <path d="M15.2 12.2c0 1.8.8 2.8 2 2.8 1.1 0 1.8-1 1.8-3"/>
+            </svg>
+            <span>Threads (@rizkybachtiar02) ↗</span>
+          </a>
+
+          <a href="https://www.instagram.com/rizkybachtiar02/" target="_blank" class="social-item">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>Instagram (@rizkybachtiar02) ↗</span>
+          </a>
+
+          <a href="mailto:rizkybachtiar222@gmail.com" class="social-item">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="4.5" width="19" height="15" rx="2"/>
+              <path d="m3.5 6.5 8.5 6.5 8.5-6.5"/>
+            </svg>
+            <span>Email (rizkybachtiar222@gmail.com) ↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Rizky Bachtiar (Kibe)</span>
+      <span>Tangerang Selatan, ID</span>
+    </footer>
+  </div>
+
+  <!-- MODAL DETAIL PROYEK -->
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Tutup">&times;</button>
+      <span class="eyebrow" id="modalCategory">Category</span>
+      <h3 class="modal-title" id="modalTitle">Judul Proyek</h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-tags" id="modalTags"></div>
+      <div class="modal-actions">
+        <a href="#" target="_blank" class="btn-solid" id="modalLink">Kunjungi ↗</a>
+        <button type="button" class="text-link" id="modalDismiss">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
