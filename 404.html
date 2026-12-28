@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Halaman Tidak Ditemukan | Kibe</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111110'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ff5522' font-family='sans-serif' font-weight='800' font-size='38'%3EK.%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .not-found {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .not-found .code {
+      font-size: clamp(4rem, 12vw, 7rem);
+      font-weight: 800;
+      line-height: 1;
+      color: var(--accent);
+      letter-spacing: -0.04em;
+    }
+    .not-found p {
+      color: var(--muted);
+      max-width: 46ch;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <main class="not-found">
+      <span class="eyebrow">Error 404</span>
+      <div class="code">404.</div>
+      <h1>Halaman yang kamu cari tidak ditemukan.</h1>
+      <p>Mungkin tautannya salah ketik atau halaman sudah dipindahkan. Kembali ke beranda untuk melihat daftar karya dan profil Kibe.</p>
+      <a href="./" class="text-link" style="margin-top: 8px;">← Kembali ke Beranda</a>
+    </main>
+  </div>
+  <script>
+    if (localStorage.getItem('kibe-theme') === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+  </script>
+</body>
+</html>
