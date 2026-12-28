@@ -516,3 +516,34 @@ h2 {
   border-color: var(--accent);
   color: var(--accent);
 }
+
+/* FOOTER RIGHT & BACK TO TOP */
+.footer-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.back-top {
+  color: var(--text);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 1px;
+}
+
+.back-top:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* ANIMASI FADE-IN HALUS SAAT SCROLL */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

@@ -134,3 +134,34 @@ if (copyEmailBtn) {
     });
   });
 }
+
+// 6. Jam Lokal WIB (Asia/Jakarta) di Footer
+const localTimeEl = document.getElementById('localTime');
+function updateLocalTime() {
+  if (!localTimeEl) return;
+  const now = new Date();
+  const timeStr = new Intl.DateTimeFormat('id-ID', {
+    timeZone: 'Asia/Jakarta',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false
+  }).format(now).replace('.', ':');
+  localTimeEl.textContent = `${timeStr} WIB`;
+}
+updateLocalTime();
+setInterval(updateLocalTime, 30000);
+
+// 7. Animasi Fade-in Ringan saat Scroll
+const revealTargets = document.querySelectorAll('.work-section, .about-section, .contact-section');
+revealTargets.forEach((el) => el.classList.add('reveal'));
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+revealTargets.forEach((el) => observer.observe(el));
